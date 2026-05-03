@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rupesh Kumar | Premium Portfolio</title>
+<script src="https://cdn.tailwindcss.com">document.addEventListener('mousemove',e=>{const c=document.getElementById('cursor');c.style.left=e.clientX+'px';c.style.top=e.clientY+'px';});const obs=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){x.target.animate([{opacity:0,transform:'translateY(30px)'},{opacity:1,transform:'translateY(0px)'}],{duration:800,fill:'forwards'})}})},{threshold:.12});document.querySelectorAll('section').forEach(s=>{s.style.opacity=0;obs.observe(s)});
+</script>
+<style>
+html{scroll-behavior:smooth} body{background:#020617;color:#fff;font-family:Inter,system-ui,sans-serif} .glass{background:rgba(255,255,255,.06);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.08)} .glow:hover{box-shadow:0 0 40px rgba(59,130,246,.35)} .gradient{background:linear-gradient(135deg,#3b82f6,#8b5cf6,#06b6d4)} .progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,#3b82f6,#8b5cf6);z-index:50;width:0%}
+</style>
+</head>
+<body class='selection:bg-cyan-400 selection:text-slate-950'><div id='cursor' style='position:fixed;width:18px;height:18px;border-radius:50%;background:rgba(34,211,238,.25);pointer-events:none;z-index:999;transform:translate(-50%,-50%);filter:blur(2px)'></div>
+<div id='bar' class='progress'></div>
+<header class='fixed top-0 w-full z-40 glass'>
+<nav class='max-w-7xl mx-auto px-6 py-4 flex justify-between items-center'>
+<h1 class='font-bold text-xl'>Rupesh Kumar</h1>
+<div class='hidden md:flex gap-6 text-sm text-slate-300'>
+<a href='#about'>About</a><a href='#skills'>Skills</a><a href='#projects'>Projects</a><a href='#contact'>Contact</a>
+</div></nav></header>
+<section class='min-h-screen flex items-center justify-center px-6'>
+<div class='max-w-6xl grid md:grid-cols-2 gap-10 items-center'>
+<div>
+<p class='text-cyan-400 mb-3'>Available for Internship • Hello, I'm</p>
+<h2 class='text-6xl font-black mb-4'>Rupesh Kumar</h2>
+<h3 class='text-2xl text-slate-300 mb-4'>Java Full Stack Developer | <span id='type'></span></h3>
+<p class='text-slate-400 mb-8'>Building scalable web apps and sharpening problem-solving skills every day.</p>
+<div class='flex gap-4 flex-wrap'><a href='#projects' class='px-6 py-3 rounded-xl gradient'>View Projects</a><a href='/mnt/data/resume-RUPESH_KUMAR - Web Development Intern-basic.pdf' download class='px-6 py-3 rounded-xl glass'>Download Resume</a><a href='#contact' class='px-6 py-3 rounded-xl glass'>Contact Me</a></div>
+<p class='mt-6 text-sm text-slate-400'>Currently focused on Java Full Stack, DSA, and building real-world products.</p>
+</div>
+<div class='flex justify-center'><div class='w-72 h-72 rounded-3xl gradient p-1'><div class='w-full h-full rounded-3xl bg-slate-900 flex items-center justify-center text-7xl'>👨‍💻</div></div></div>
+</div></section>
+<section id='about' class='max-w-6xl mx-auto px-6 py-24'>
+<h2 class='text-4xl font-bold mb-6'>About Me</h2><p class='text-slate-300 max-w-3xl'>I am a Computer Science student focused on building production-ready web applications, mastering Data Structures & Algorithms, and exploring the future of AI-driven software.</p>
+<div class='grid md:grid-cols-4 gap-4 mt-10'>
+<div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>5+</h3><p>Projects Built</p></div>
+<div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>250+</h3><p>Problems Solved</p></div>
+<div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>15+</h3><p>Technologies</p></div>
+<div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>365</h3><p>Learning Streak</p></div>
+</div></section>
+<section id='skills' class='max-w-6xl mx-auto px-6 py-24'><h2 class='text-4xl font-bold mb-10'>Skills</h2><div class='grid md:grid-cols-3 gap-6'>
+<div class='glass p-6 rounded-2xl'><h3 class='font-semibold mb-3'>Frontend</h3><p>HTML • CSS • JavaScript • React • Tailwind</p></div>
+<div class='glass p-6 rounded-2xl'><h3 class='font-semibold mb-3'>Backend</h3><p>Java • Spring Boot • REST APIs • Node.js</p></div>
+<div class='glass p-6 rounded-2xl'><h3 class='font-semibold mb-3'>Database & Tools</h3><p>MySQL • MongoDB • Git • GitHub • VS Code</p></div>
+</div></section>
+<section class='max-w-6xl mx-auto px-6 pb-8'><div class='glass p-6 rounded-2xl text-center'><h2 class='text-2xl font-bold mb-2'>Recruiter Snapshot</h2><p class='text-slate-300'>Full-stack builder with internship experience, hands-on project delivery, and strong growth mindset. Ready to contribute from day one.</p></div></section><section id='projects' class='max-w-6xl mx-auto px-6 py-24'><h2 class='text-4xl font-bold mb-10'>Featured Projects</h2><div class='grid md:grid-cols-2 gap-6'>
+<div class='glass glow p-6 rounded-2xl'><h3 class='text-xl font-bold'>Lost & Found @ REC</h3><p class='text-slate-400'>Smart campus platform to report and recover lost items.</p></div>
+<div class='glass glow p-6 rounded-2xl'><h3 class='text-xl font-bold'>Love Letter Generator</h3><p class='text-slate-400'>Fun personalized message generator with stylish UI.</p></div>
+<div class='glass glow p-6 rounded-2xl'><h3 class='text-xl font-bold'>Student Management System</h3><p class='text-slate-400'>CRUD-based management system for student records.</p></div>
+<div class='glass glow p-6 rounded-2xl'><h3 class='text-xl font-bold'>AI Chatbot</h3><p class='text-slate-400'>Intelligent chatbot assistant.</p></div>
+</div></section>
+<section id='contact' class='max-w-4xl mx-auto px-6 py-24'><h2 class='text-4xl font-bold mb-8'>Contact</h2><div class='glass p-8 rounded-2xl'><form class='grid gap-4'><input class='bg-slate-800 p-3 rounded-xl' placeholder='Name'><input class='bg-slate-800 p-3 rounded-xl' placeholder='Email'><textarea class='bg-slate-800 p-3 rounded-xl' rows='5' placeholder='Message'></textarea><button class='gradient rounded-xl py-3'>Send Message</button></form><div class='mt-6 text-slate-300'><p>GitHub: B2hack-fang</p><p>LinkedIn: rupesh-sahu-489b422ba</p><p>Email: sahu03901@gmail.com</p><p>Location: India</p></div></div></section>
+<section class='max-w-6xl mx-auto px-6 py-24'><h2 class='text-4xl font-bold mb-10'>GitHub Momentum</h2><div class='grid md:grid-cols-3 gap-6'><div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>50+</h3><p>Commits This Month</p></div><div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>10+</h3><p>Repositories Built</p></div><div class='glass p-6 rounded-2xl'><h3 class='text-3xl font-bold'>∞</h3><p>Learning Mindset</p></div></div></section><section class='max-w-6xl mx-auto px-6 py-24'><h2 class='text-4xl font-bold mb-10'>Testimonials</h2><div class='grid md:grid-cols-3 gap-6'><div class='glass p-6 rounded-2xl'>Reliable, fast learner, and execution focused.</div><div class='glass p-6 rounded-2xl'>Strong ownership mindset with solid technical curiosity.</div><div class='glass p-6 rounded-2xl'>Brings energy, discipline, and growth attitude.</div></div></section><footer class='border-t border-white/10 py-8 text-center text-slate-400'>© 2026 Rupesh Kumar. Crafted with ambition.</footer>
+<script>
+const words=['Problem Solver','Future AI Engineer','Full Stack Builder'];let i=0,j=0,del=false;const el=document.getElementById('type');setInterval(()=>{const w=words[i];el.textContent=w.slice(0,j);if(!del){j++;if(j>w.length){del=true;setTimeout(()=>{},500)}}else{j--;if(j===0){del=false;i=(i+1)%words.length}}},120);
+window.addEventListener('scroll',()=>{const h=document.documentElement;const sc=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;document.getElementById('bar').style.width=sc+'%';});
+</script>
+</body></html>
